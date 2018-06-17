@@ -1,3 +1,5 @@
+# [Home](./)
+
 - [Privacy](./Privacy)
 - [Disclaimer](./Disclaimer)
 - [How to set up a private instance of Postie]
