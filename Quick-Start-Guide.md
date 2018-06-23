@@ -21,7 +21,7 @@ You may not want to use all commands the bot has. You can disable some of them b
 
 # 4.: Elevate your mates
 
-Some users on your server might need a higher permission level, e.g. if they are administrators(but do not have the "Administrator" permission). You can change a user-specific level by using `level <mention to the user> <number>`.
+Some users on your server might need a higher permission level, e.g. if they are administrators(but do not have the "Administrator" permission). You can change a user-specific level by using `setlevel <mention> <number>`.
 
 # 5.: Do whatever you want
 
