@@ -1,4 +1,4 @@
-# Adding postie to your server
+# Adding Postie to your server
 
 ### Using the public bot
 
