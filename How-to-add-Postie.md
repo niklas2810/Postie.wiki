@@ -2,7 +2,7 @@
 
 ### Using the public bot
 
-You can use this [invite link](https://discordapp.com/oauth2/authorize?client_id=453145855307022346&scope=bot) to invite the public instance of postie to your server.
+You can use this [invite link](https://discordapp.com/oauth2/authorize?client_id=453145855307022346&scope=bot) to invite Postie to your server.
 
 ### Alternative: Using a custom instance
 
