@@ -4,10 +4,25 @@ Hello! Here you can find a list of all commands the bot has (or will have soon).
 They are sorted by topic, use these links to shorten your way:
 
 - [General commands](#general-commands)
+  - [Answer](#answer)
+  - [Help](#help)
+  - [Invite](#invite)
+  - [Reload](#reload)
+  - [Remove](#remove)
+  - [Stats](#stats)
+  - [Version](#version)
 - [Command management commands (Disable + Enable)](#command-management-commands)
+  - [Disable](#disable)
+  - [Enable](#enable)
 - [Permission management commands](/#permission-management-commands)
+  - [Defaultlevel](#defaultlevel)
+  - [Level](#level)
+  - [Setlevel](#setlevel)
 - [Random commands](#random-commands)
+  - [Dice](#dice)
+  - [Randomize](#randomize)
 - [Voting commands](#voting-commands)
+  - [Vote](#vote)
 
 
 Some quick hints:
@@ -21,7 +36,7 @@ Some quick hints:
 ***
 ### Answer
 
-`Using the answer command you can add a custom answer. If a command does not exist, you can simply use this command to ad a reply for it.`
+`Using the answer command you can add a custom answer. If a command does not exist, you can simply use this command to add a reply for it.`
 - Required Permission Level: 2
 - How to Use:
   - `answer add Hello // Hello there!`
@@ -169,7 +184,7 @@ Some quick hints:
 ***
 ### Dice
 
-`Using dice you can roll a dice`
+`Using dice you can roll a dice.`
 
 - Required Permission Level: 1
 - How to Use:
