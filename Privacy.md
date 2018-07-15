@@ -11,15 +11,17 @@ Please be aware that your data is not stored encrypted, so never enter private i
 
 What is stored:
 
-- Your unique Discord ID
+- Your unique Discord ID (not related with your Discord name, a long number)
 - Your permission level on all guilds you are in
-- Statistics for minigames
+- Statistics for minigames, and other data stored in JSON format
 
 Why this information is required:
 
 - ID: In order to identify you even if you changed your nickname.
 - Permission Level: To make sure you are allowed to use a specific command
-- Statistics: To look up how often you played a game and how many times you won/lost
+- JSON data: To provide storage per user for minigames or custom settings (like a special nickname)
 
+Note: Some of the features described here might not be implemented yet, but can already request data about it (or about the places where the data will be stored). That's why some files in your request may be empty.
 
 You always have the right to request or delete your data, according to the GDPR. 
+For that you can use the `privacy` command. Click [here](./Command-List#privacy) to see how to use it.
