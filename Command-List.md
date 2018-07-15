@@ -7,6 +7,7 @@ They are sorted by topic, use these links to shorten your way:
   - [Answer](#answer)
   - [Help](#help)
   - [Invite](#invite)
+  - [Privacy](#privacy)
   - [Reload](#reload)
   - [Remove](#remove)
   - [Stats](#stats)
@@ -14,7 +15,8 @@ They are sorted by topic, use these links to shorten your way:
 - [Command management commands (Disable + Enable)](#command-management-commands)
   - [Disable](#disable)
   - [Enable](#enable)
-- [Permission management commands](/#permission-management-commands)
+  - [Leave](#leave)
+- [Permission management commands](#permission-management-commands)
   - [Defaultlevel](#defaultlevel)
   - [Level](#level)
   - [Setlevel](#setlevel)
@@ -73,6 +75,24 @@ Some quick hints:
   - `invite`
     - You will receive a private message.
     - **Please make sure that you allowed direct messages for this server.**
+
+### Privacy
+`Using the privacy command you can request your personal information stored and delete it.`
+- Required Permission Level: 0 (Usable for everyone)
+- How to Use:
+  - `privacy request me`
+    - You will receive a private message containing a zip file which contains all of your personal information.
+    - **Please make sure that you allowed direct messages for this server.**
+  - ~~`privacy request guild`~~
+    - This command does not exist due some IDs of users will be shown in the files. 
+    - This is not critical information, but i think its better if its not shown in a list.
+  - `privacy delete me`
+    - Deletes all personal information stored about a user (permission levels and JSON data).
+    - **This action is not reversible.**
+  - `privacy delete guild`
+    - Deletes all data associated with a guild (JSON data, answers, permission levels).
+    - **This action is not reversible.**
+    - **Only executable by Level-3-Users.**
 
 ### Reload
 
@@ -137,6 +157,16 @@ Some quick hints:
   - `enable <command name>`
     - Enables the command specified
     - You can not activate the `enable` or `disable` command, they are always enabled.
+
+### Leave
+`Using leave the bot removes all data and leaves the server.`
+
+- Required Permission Level: 3
+- How to Use:
+  - `leave`
+    - Removes all guild data (same as: `privacy delete guild`).
+    - Bots leaves the server after deleting data.
+    - Cross-Server userdata will not be deleted.
 
 ## Permission management commands
 
