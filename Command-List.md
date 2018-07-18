@@ -1,6 +1,14 @@
 # Command List
 
 Hello! Here you can find a list of all commands the bot has (or will have soon).
+
+Permission Levels:
+- 0 (This user has nearly no privileges, despite of "privacy" which always have to be usable)
+- 1 (Default Level, used for the basic commands)
+- 2 (Elevated Level, used for creating polls)
+- 3 (Administrator Level, used for administrative tasks (leave, defaultlevel, enable/disable))
+- 5 (Debugging Level, needs direct database access to set it, only used in the debug bot, not in the main bot)
+
 They are sorted by topic, use these links to shorten your way:
 
 - [General commands](#general-commands)
@@ -25,6 +33,9 @@ They are sorted by topic, use these links to shorten your way:
   - [Randomize](#randomize)
 - [Voting commands](#voting-commands)
   - [Vote](#vote)
+- [Broadcasting commands](#broadcasting-commands)
+  - [Broadcast](#broadcasts)
+  - [Nobroadcasts](#nobroadcasts)
 
 
 Some quick hints:
@@ -251,3 +262,29 @@ Some quick hints:
     - Example: `vote What would you like to eat? // Pizza, Pasta`
     - Numbers as Reactions are automatically added.
     - Multiple reactions are allowed.
+
+
+## Broadcasting commands
+
+***
+### Broadcast
+
+`Using broadcast the bot maintainer can send messages to all servers the bot is on.`
+
+- Required Permission Level: 1 (You need to be the maintainer stored in the configuration)
+- How to use:
+  - `broadcast`
+    - The bot will send you a direct messages if you are permitted to broadcast a message.
+    - If you are not allowed to, the bot will tell you that.
+    - Again, you can disable broadcasts on your server using [Nobroadcasts](#nobroadcasts)
+
+### Noroadcasts
+
+`Using nobroadcasts you can disable/enable broadcast messages on your server.`
+
+- Required Permission Level: 3
+- Short Form: `nobr`
+- How to use:
+  - `nobroadcasts`
+    - If currently active (default): You wont receive any broadcast messages until you use the command again to reactivate it.
+    - If currently disabled: You will receive those messages again until you disable them with the command.
