@@ -34,7 +34,7 @@ They are sorted by topic, use these links to shorten your way:
 - [Voting commands](#voting-commands)
   - [Vote](#vote)
 - [Broadcasting commands](#broadcasting-commands)
-  - [Broadcast](#broadcasts)
+  - [Broadcast](#broadcast)
   - [Nobroadcasts](#nobroadcasts)
 
 
@@ -278,7 +278,7 @@ Some quick hints:
     - If you are not allowed to, the bot will tell you that.
     - Again, you can disable broadcasts on your server using [Nobroadcasts](#nobroadcasts)
 
-### Noroadcasts
+### Nobroadcasts
 
 `Using nobroadcasts you can disable/enable broadcast messages on your server.`
 
