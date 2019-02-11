@@ -6,7 +6,7 @@ So, you have added the bot to a new server. What to do next?
 2. Set up the default level
 3. Disable specific commands
 4. Elevate your mates
-5. (Disable Broadcasts)? :(
+5. (Disable Broadcasts)?
 
 # 1.: Giving the bot the required permissions
 
