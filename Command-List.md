@@ -231,7 +231,7 @@ Some quick hints:
 - How to Use:
   - `dice`
     - Rolls a dice, returns a number from 1 to 6.
-    - This could be used for spam, if you wish deactivate the command using `disable dice`.
+    - This could be used for spam, deactivate the command using `disable dice`.
 
 ### Randomize
 
@@ -240,7 +240,7 @@ Some quick hints:
 - Required Permission Level: 1
 - How to Use:
   - `randomize <List>`
-    - The `List` are simply terms separated by commas, e.g. `Pizza, Shushi, Tacos, Nachos`.
+    - `List` is simply terms separated by commas, e.g. `Pizza, Shushi, Tacos, Nachos`.
     - These words will be brought into a random order, e.g. `1. Pizza   2. Tacos   3. Nachos   4. Sushi`.
 
 
@@ -274,9 +274,9 @@ Some quick hints:
 - Required Permission Level: 1 (You need to be the maintainer stored in the configuration)
 - How to use:
   - `broadcast`
-    - The bot will send you a direct messages if you are permitted to broadcast a message.
+    - The bot will send you a direct message if you are permitted to broadcast a message.
     - If you are not allowed to, the bot will tell you that.
-    - Again, you can disable broadcasts on your server using [Nobroadcasts](#nobroadcasts)
+    - You can disable broadcasts on your server using [Nobroadcasts](#nobroadcasts)
 
 ### Nobroadcasts
 
