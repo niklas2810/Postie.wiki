@@ -18,7 +18,7 @@ As members need a specific permission level to use a command (this should preven
 
 # 3.: Disable unwanted commands
 
-You may not want to use all commands the bot has. You can disable some of them by using `disable` and `enable`. You can disable / enable all commands, except the both commands itself.
+You may not want to use all commands the bot has. You can disable some of them by using `disable` and `enable`. You can disable / enable all commands, except the both commands itself and the `privacy` command.
 
 # 4.: Elevate your mates
 
