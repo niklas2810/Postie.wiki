@@ -3,7 +3,7 @@
 Hello! Here you can find a list of all commands the bot has (or will have soon).
 
 Permission Levels:
-- 0 (This user has nearly no privileges, despite of "privacy" which always have to be usable)
+- 0 (This user has nearly no privileges, despite of "privacy" which always has to be usable)
 - 1 (Default Level, used for the basic commands)
 - 2 (Elevated Level, used for creating polls)
 - 3 (Administrator Level, used for administrative tasks (leave, defaultlevel, enable/disable))
