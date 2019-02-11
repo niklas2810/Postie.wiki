@@ -117,8 +117,8 @@ Some quick hints:
 - Required Permission Level: 3
 - How to Use:
   - `remove <message id>`
-    - That removes a specific message by ID.
-    - You can get the ID of a message by right-clicking it and pressing `Copy ID`. (You will have to activate `Developer Mode` under `Apperance -> Advanced`).
+    - Removes a specific message by its ID.
+    - You can get the ID of a message by right-clicking it and pressing `Copy ID`. (You will have to activate `Developer Mode` under `Appereance -> Advanced`).
   - `remove <amount of messages>`
     - That removes a specific amount of messages.
     - You have to delete an amount of 2-100 messages.
