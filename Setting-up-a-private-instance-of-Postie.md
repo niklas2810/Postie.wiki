@@ -23,9 +23,13 @@ Now you will need to run the `Gradle` script, do that by installing [Gradle](htt
 
 If you are not familiar with Gradle, you may not find the JAR. It's under `build -> libs`. The file you want to run the bot is the `...-withDependencies.jar` file.
 
+## Alternative: Download a release
+
+If you don't want to build Postie on your own, you can simply download the latest [release version](https://github.com/Chromecube/Postie/releases).
+
 # 2.: Start the Jar
 
-Now copy your .jar-File to wherever you want, e.g. on a server (if you did not build it there). You can simply start it, if you have `Java` installed, by using `java -jar <file name>`. If some problems occur, please make sure that the directory permissions has been set up correctly.
+Now copy your .jar-File to wherever you want, e.g. on a server (if you did not build it there). You can simply start it, if you have `Java` installed, by using `java -jar <file name>`. If some problems occur, please make sure that the directory permissions were set up correctly.
 
 # 3.: Setting up Postie
 
