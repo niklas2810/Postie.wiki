@@ -42,7 +42,7 @@ Some quick hints:
 
 - "Server" and "Guild" is the same.
 - "reaction" means the little emojis you can click on under a message.
-- "Permission Level" is a custom setting you can change for every user on your server, giving him (not) the permission to execute some commands.
+- "Permission Level" is a custom setting you can change for every user on your server, giving him/her (not) the permission to execute some commands or perform certain actions.
 
 ## General commands
 
